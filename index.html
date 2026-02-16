@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mask Tee's | Wear the Legend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#E11D48',
+                            yellow: '#FFB000',
+                            black: '#0F0F0F',
+                            gray: '#1A1A1A'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <span class="text-2xl font-black tracking-tighter uppercase mask-gradient">Mask Tee's</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-white hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="shop.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Shop</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                        <a href="contact.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <a href="shop.html"
+                        class="bg-brand-red hover:bg-red-700 text-white px-6 py-2 rounded-full font-bold transition-all transform hover:scale-105 shadow-lg shadow-red-900/50">
+                        Buy Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+            <div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-brand-red/20 rounded-full blur-[100px]">
+            </div>
+            <div
+                class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-brand-yellow/10 rounded-full blur-[100px]">
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-left animate-fade-in">
+                <h2 class="text-brand-yellow font-bold tracking-widest text-sm uppercase mb-4">Sri Lankan Heritage
+                    Reborn</h2>
+                <h1 class="text-6xl md:text-8xl font-black leading-tight mb-6">
+                    WEAR THE <br>
+                    <span class="mask-gradient">LEGEND</span>
+                </h1>
+                <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-lg leading-relaxed">
+                    Premium t-shirts featuring authentic Sri Lankan traditional masks. Guruluraksha, Nagaraksha, and
+                    more brought to life on modern streetwear.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="shop.html"
+                        class="px-8 py-4 bg-white text-black font-bold text-lg rounded-full hover:bg-gray-200 transition-all flex items-center justify-center gap-2">
+                        Shop Collection
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                    <a href="about.html"
+                        class="px-8 py-4 border border-white/20 text-white font-bold text-lg rounded-full hover:bg-white/10 transition-all text-center">
+                        Our Story
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 mt-16 md:mt-0 relative flex justify-center">
+                <!-- Placeholder for Hero Image -->
+                <div class="relative w-[400px] h-[500px] md:w-[500px] md:h-[600px] animate-float">
+                    <!-- Shirt SVG Placeholder since generation failed -->
+                    <svg viewBox="0 0 500 600" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="w-full h-full drop-shadow-2xl">
+                        <!-- Simple T-shirt Shape -->
+                        <path
+                            d="M150 50 L200 20 H300 L350 50 L400 150 L350 180 L350 550 H150 L150 180 L100 150 L150 50 Z"
+                            fill="#111" stroke="#333" stroke-width="2" />
+                        <!-- Mask Graphic Placeholder on Shirt -->
+                        <circle cx="250" cy="200" r="60" fill="#E11D48" opacity="0.8" />
+                        <circle cx="230" cy="190" r="15" fill="#FFE500" />
+                        <circle cx="270" cy="190" r="15" fill="#FFE500" />
+                        <path d="M220 230 Q250 260 280 230" stroke="#FFF" stroke-width="5" fill="none" />
+                    </svg>
+
+                    <!-- Decorative Circle behind -->
+                    <div
+                        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] border border-white/10 rounded-full -z-10">
+                    </div>
+                    <div
+                        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] border border-white/5 rounded-full -z-10 border-dashed">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Section -->
+    <section class="py-20 bg-brand-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-brand-red font-bold uppercase tracking-widest text-sm">Best Sellers</h3>
+                <h2 class="text-4xl md:text-5xl font-black mt-2">The Raksha Collection</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product Card 1 -->
+                <div
+                    class="group relative bg-[#0F0F0F] rounded-2xl overflow-hidden border border-white/5 hover:border-brand-red/50 transition-all duration-300">
+                    <div class="aspect-[4/5] overflow-hidden bg-gray-800/50 flex items-center justify-center relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-end p-6">
+                            <a href="shop.html"
+                                class="w-full bg-white text-black py-3 rounded-lg font-bold text-center hover:bg-brand-yellow transition-colors">View
+                                Details</a>
+                        </div>
+                        <svg class="w-2/3 h-2/3 text-gray-600 group-hover:scale-110 transition-transform duration-500"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Guruluraksha</h3>
+                        <p class="text-gray-400 text-sm mb-4">Protection & Good Fortune</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-brand-yellow">LKR 3,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div
+                    class="group relative bg-[#0F0F0F] rounded-2xl overflow-hidden border border-white/5 hover:border-brand-red/50 transition-all duration-300">
+                    <div class="aspect-[4/5] overflow-hidden bg-gray-800/50 flex items-center justify-center relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-end p-6">
+                            <a href="shop.html"
+                                class="w-full bg-white text-black py-3 rounded-lg font-bold text-center hover:bg-brand-yellow transition-colors">View
+                                Details</a>
+                        </div>
+                        <svg class="w-2/3 h-2/3 text-gray-600 group-hover:scale-110 transition-transform duration-500"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Nagaraksha</h3>
+                        <p class="text-gray-400 text-sm mb-4">Power & Protection from Evil</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-brand-yellow">LKR 3,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div
+                    class="group relative bg-[#0F0F0F] rounded-2xl overflow-hidden border border-white/5 hover:border-brand-red/50 transition-all duration-300">
+                    <div class="aspect-[4/5] overflow-hidden bg-gray-800/50 flex items-center justify-center relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-end p-6">
+                            <a href="shop.html"
+                                class="w-full bg-white text-black py-3 rounded-lg font-bold text-center hover:bg-brand-yellow transition-colors">View
+                                Details</a>
+                        </div>
+                        <svg class="w-2/3 h-2/3 text-gray-600 group-hover:scale-110 transition-transform duration-500"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Giriraksha</h3>
+                        <p class="text-gray-400 text-sm mb-4">Symbol of Strength</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-brand-yellow">LKR 3,500</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="shop.html"
+                    class="inline-block border-2 border-brand-red text-brand-red px-10 py-3 rounded-full font-bold hover:bg-brand-red hover:text-white transition-all uppercase tracking-widest">
+                    View All Designs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <span class="text-2xl font-black tracking-tighter uppercase mask-gradient">Mask Tee's</span>
+                    <p class="mt-4 text-gray-500 text-sm leading-relaxed">
+                        Bringing ancient Sri Lankan mysticism to modern fashion. Crafted with pride, worn with legend.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Shop</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="shop.html" class="hover:text-brand-red transition-colors">All Products</a></li>
+                        <li><a href="shop.html" class="hover:text-brand-red transition-colors">New Arrivals</a></li>
+                        <li><a href="shop.html" class="hover:text-brand-red transition-colors">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Company</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="about.html" class="hover:text-brand-red transition-colors">Our Story</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-red transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>Colombo, Sri Lanka</li>
+                        <li>hello@masktees.lk</li>
+                        <li>+94 77 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-gray-600 text-sm">
+                <p>&copy; 2024 Mask Tee's. Made with pride in Sri Lanka.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

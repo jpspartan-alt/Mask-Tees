@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Mask Tee's</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#E11D48',
+                            yellow: '#FFB000',
+                            black: '#0F0F0F',
+                            gray: '#1A1A1A'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <a href="index.html" class="text-2xl font-black tracking-tighter uppercase mask-gradient">Mask
+                        Tee's</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="shop.html"
+                            class="text-white hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Shop</a>
+                        <a href="about.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                        <a href="contact.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <!-- Cart Icon Placeholder -->
+                <div class="relative cursor-pointer hover:bg-white/10 p-2 rounded-full transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span
+                        class="absolute top-0 right-0 bg-brand-red text-white text-xs font-bold px-1.5 py-0.5 rounded-full">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-12 text-center bg-brand-gray/50">
+        <h1 class="text-4xl md:text-6xl font-black uppercase tracking-tight mb-4">The Collection</h1>
+        <p class="text-gray-400 max-w-2xl mx-auto">Discover our exclusive range of Sri Lankan traditional mask inspired
+            apparel. Each piece tells a story of protection, power, and prosperity.</p>
+    </header>
+
+    <!-- Shop Layout -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 flex flex-col md:flex-row gap-12">
+
+        <!-- Sidebar Filters -->
+        <aside class="w-full md:w-1/4 space-y-8">
+            <div>
+                <h3 class="font-bold text-lg mb-4 border-b border-white/10 pb-2">Categories</h3>
+                <ul class="space-y-2 text-gray-400">
+                    <li
+                        class="flex items-center justify-between cursor-pointer hover:text-brand-yellow transition-colors">
+                        <span class="font-medium text-white">All</span> <span>(12)</span></li>
+                    <li
+                        class="flex items-center justify-between cursor-pointer hover:text-brand-yellow transition-colors">
+                        <span>Raksha Series</span> <span>(5)</span></li>
+                    <li
+                        class="flex items-center justify-between cursor-pointer hover:text-brand-yellow transition-colors">
+                        <span>Sanni Series</span> <span>(3)</span></li>
+                    <li
+                        class="flex items-center justify-between cursor-pointer hover:text-brand-yellow transition-colors">
+                        <span>Modern Abstract</span> <span>(4)</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 border-b border-white/10 pb-2">Size</h3>
+                <div class="flex flex-wrap gap-2">
+                    <button
+                        class="w-10 h-10 border border-white/20 rounded hover:border-brand-yellow hover:text-brand-yellow transition-colors">S</button>
+                    <button
+                        class="w-10 h-10 border border-white/20 rounded hover:border-brand-yellow hover:text-brand-yellow transition-colors">M</button>
+                    <button
+                        class="w-10 h-10 border border-white/20 rounded hover:border-brand-yellow hover:text-brand-yellow transition-colors">L</button>
+                    <button
+                        class="w-10 h-10 border border-white/20 rounded hover:border-brand-yellow hover:text-brand-yellow transition-colors">XL</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <main class="w-full md:w-3/4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Product 1 -->
+                <div
+                    class="group bg-brand-gray rounded-xl overflow-hidden hover:shadow-[0_0_30px_rgba(225,29,72,0.15)] transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative overflow-hidden aspect-[4/5] bg-[#151515]">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-700">
+                            <!-- T-Shirt SVG Generic -->
+                            <svg class="w-2/3 h-2/3" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="bg-white text-black p-3 rounded-full hover:bg-brand-yellow hover:scale-110 transition-all shadow-lg"
+                                title="Add to Cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-1">Guruluraksha Classic</h4>
+                        <p class="text-sm text-gray-500 mb-2">Black / Cotton</p>
+                        <span class="text-brand-yellow font-bold text-xl">LKR 3,500</span>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div
+                    class="group bg-brand-gray rounded-xl overflow-hidden hover:shadow-[0_0_30px_rgba(225,29,72,0.15)] transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative overflow-hidden aspect-[4/5] bg-[#151515]">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-700">
+                            <svg class="w-2/3 h-2/3" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="bg-white text-black p-3 rounded-full hover:bg-brand-yellow hover:scale-110 transition-all shadow-lg"
+                                title="Add to Cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-1">Nagaraksha Blue</h4>
+                        <p class="text-sm text-gray-500 mb-2">Navy / Premium Fit</p>
+                        <span class="text-brand-yellow font-bold text-xl">LKR 3,800</span>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div
+                    class="group bg-brand-gray rounded-xl overflow-hidden hover:shadow-[0_0_30px_rgba(225,29,72,0.15)] transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative overflow-hidden aspect-[4/5] bg-[#151515]">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-700">
+                            <svg class="w-2/3 h-2/3" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="bg-white text-black p-3 rounded-full hover:bg-brand-yellow hover:scale-110 transition-all shadow-lg"
+                                title="Add to Cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-1">Giniraksha Fire</h4>
+                        <p class="text-sm text-gray-500 mb-2">Red / Heavyweight</p>
+                        <span class="text-brand-yellow font-bold text-xl">LKR 4,000</span>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div
+                    class="group bg-brand-gray rounded-xl overflow-hidden hover:shadow-[0_0_30px_rgba(225,29,72,0.15)] transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative overflow-hidden aspect-[4/5] bg-[#151515]">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-700">
+                            <svg class="w-2/3 h-2/3" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.2 4.6l-5.6-2c-.5-.2-1-.2-1.5 0l-5.6 2c-.6.2-1 .7-1 1.4v2h14v-2c0-.7-.4-1.2-1-1.4zM4 9v11c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V9H4z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
+                            <button
+                                class="bg-white text-black p-3 rounded-full hover:bg-brand-yellow hover:scale-110 transition-all shadow-lg"
+                                title="Add to Cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-1">Mayura Pattern</h4>
+                        <p class="text-sm text-gray-500 mb-2">White / Minimalist</p>
+                        <span class="text-brand-yellow font-bold text-xl">LKR 3,500</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-16 text-center">
+                <button
+                    class="text-white hover:text-brand-yellow border-b border-transparent hover:border-brand-yellow transition-all pb-1">Load
+                    More Products</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <span class="text-xl font-black uppercase text-white">Mask Tee's</span>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-4">Support</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>FAQ</li>
+                        <li>Returns</li>
+                        <li>Sizing Guide</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-gray-600 text-sm text-center border-t border-white/10 pt-8">&copy; 2024 Mask Tee's. All
+                rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

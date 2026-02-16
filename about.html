@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Mask Tee's</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#E11D48',
+                            yellow: '#FFB000',
+                            black: '#0F0F0F',
+                            gray: '#1A1A1A'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <a href="index.html" class="text-2xl font-black tracking-tighter uppercase mask-gradient">Mask
+                        Tee's</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="shop.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Shop</a>
+                        <a href="about.html"
+                            class="text-white hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                        <a href="contact.html"
+                            class="text-gray-300 hover:text-brand-yellow px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <a href="shop.html"
+                        class="bg-white hover:bg-gray-200 text-black px-4 py-2 rounded-full font-bold transition-all text-sm">Shop
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-40 pb-20 relative overflow-hidden">
+        <div class="absolute top-0 w-full h-full bg-gradient-to-b from-brand-red/10 to-transparent z-0"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-6">Preserving <span
+                    class="mask-gradient">Legend</span></h1>
+            <p class="text-xl md:text-2xl text-gray-400 leading-relaxed">
+                Mask Tee's is more than a clothing brand. It is a tribute to the mystical heritage of Sri Lanka, woven
+                into the fabric of modern streetwear.
+            </p>
+        </div>
+    </header>
+
+    <!-- Content Sections -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center mb-24">
+            <div>
+                <div
+                    class="relative w-full aspect-square bg-[#151515] rounded-2xl overflow-hidden border border-white/5 flex items-center justify-center">
+                    <!-- Placeholder SVG for Craftsmanship -->
+                    <svg class="w-1/2 h-1/2 text-brand-red opacity-80" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                    </svg>
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-red/20 to-transparent mix-blend-overlay">
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-brand-yellow">The Story of Raksha</h2>
+                <div class="space-y-6 text-gray-400 leading-relaxed">
+                    <p>
+                        For centuries, traditional Sri Lankan masks have been used in rituals, healing ceremonies, and
+                        dance dramas known as "Kolam" and "Sanni Yakuma". The Raksha masks, characterized by their
+                        vibrant colors and bulging eyes, are symbols of protection.
+                    </p>
+                    <p>
+                        The <strong>Guruluraksha</strong> (Eagle Devil) is believed to bring good luck and drive away
+                        evil spirits. The <strong>Nagaraksha</strong> (Cobra Devil) symbolizes power and protection from
+                        danger. Each design we print carries these ancient meanings.
+                    </p>
+                    <br>
+                    <a href="shop.html"
+                        class="text-white border-b border-brand-red hover:text-brand-red transition-colors inline-block pb-1">Explore
+                        the styles →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center pb-20">
+            <div class="order-2 md:order-1">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-brand-yellow">Uncompromising Quality</h2>
+                <div class="space-y-6 text-gray-400 leading-relaxed">
+                    <p>
+                        We believe that a legend deserves the best canvas. That's why we use 100% premium combed cotton
+                        for our t-shirts. Heavyweight yet breathable, designed to last.
+                    </p>
+                    <p>
+                        Our prints use high-definition DTG (Direct to Garment) technology to ensure that every intricate
+                        detail of the traditional mask is captured with vibrant accuracy and durability.
+                    </p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <div
+                    class="relative w-full aspect-video bg-[#151515] rounded-2xl overflow-hidden border border-white/5 flex items-center justify-center">
+                    <svg class="w-24 h-24 text-gray-700" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.357 1.657 1.357" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 py-12 text-center text-gray-600 text-sm">
+        <p>&copy; 2024 Mask Tee's. Made in Sri Lanka.</p>
+    </footer>
+
+</body>
+
+</html>
